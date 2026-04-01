@@ -1,0 +1,2 @@
+/opt/local/bin/ar qc libntt_global.a CMakeFiles/ntt_global.dir/global.cpp.o CMakeFiles/ntt_global.dir/arch/kokkos_aliases.cpp.o CMakeFiles/ntt_global.dir/utils/cargs.cpp.o CMakeFiles/ntt_global.dir/utils/timer.cpp.o CMakeFiles/ntt_global.dir/utils/diag.cpp.o CMakeFiles/ntt_global.dir/utils/progressbar.cpp.o CMakeFiles/ntt_global.dir/utils/reporter.cpp.o CMakeFiles/ntt_global.dir/utils/param_container.cpp.o
+/opt/local/bin/ranlib libntt_global.a

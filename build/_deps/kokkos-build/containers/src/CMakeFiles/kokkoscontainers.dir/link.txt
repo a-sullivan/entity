@@ -1,0 +1,2 @@
+/opt/local/bin/ar qc libkokkoscontainers.a CMakeFiles/kokkoscontainers.dir/impl/Kokkos_UnorderedMap_impl.cpp.o
+/opt/local/bin/ranlib libkokkoscontainers.a

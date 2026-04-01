@@ -1,0 +1,2 @@
+/opt/local/bin/ar qc libkokkosalgorithms.a CMakeFiles/kokkosalgorithms.dir/KokkosAlgorithms_dummy.cpp.o
+/opt/local/bin/ranlib libkokkosalgorithms.a

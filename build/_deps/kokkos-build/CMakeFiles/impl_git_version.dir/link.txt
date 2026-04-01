@@ -1,0 +1,2 @@
+/opt/local/bin/ar qc libimpl_git_version.a CMakeFiles/impl_git_version.dir/generated/Kokkos_Version_Info.cpp.o
+/opt/local/bin/ranlib libimpl_git_version.a

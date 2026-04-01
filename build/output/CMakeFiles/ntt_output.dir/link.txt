@@ -1,0 +1,2 @@
+/opt/local/bin/ar qc libntt_output.a CMakeFiles/ntt_output.dir/stats.cpp.o CMakeFiles/ntt_output.dir/fields.cpp.o CMakeFiles/ntt_output.dir/utils/interpret_prompt.cpp.o CMakeFiles/ntt_output.dir/writer.cpp.o CMakeFiles/ntt_output.dir/checkpoint.cpp.o CMakeFiles/ntt_output.dir/utils/writers.cpp.o CMakeFiles/ntt_output.dir/utils/readers.cpp.o
+/opt/local/bin/ranlib libntt_output.a
