@@ -74,18 +74,19 @@ namespace ntt {
       for (const auto& species : local_domain->species) {
         species.CheckpointDeclare(g_checkpoint_writer.io());
       }
+      adios2::IO& ckpt_io = g_checkpoint_writer.io();
       for (auto d { 0u }; d < M::Dim; ++d) {
-        g_checkpoint_writer.io().DefineVariable<real_t>(
+        ckpt_io.DefineVariable<real_t>(
           fmt::format("subdomain_x%d_min", d + 1),
           { adios2::UnknownDim },
           { adios2::UnknownDim },
           { adios2::UnknownDim });
-        g_checkpoint_writer.io().DefineVariable<real_t>(
+        ckpt_io.DefineVariable<real_t>(
           fmt::format("subdomain_x%d_max", d + 1),
           { adios2::UnknownDim },
           { adios2::UnknownDim },
           { adios2::UnknownDim });
-        g_checkpoint_writer.io().DefineVariable<ncells_t>(
+        ckpt_io.DefineVariable<ncells_t>(
           fmt::format("subdomain_nx%d", d + 1),
           { adios2::UnknownDim },
           { adios2::UnknownDim },
